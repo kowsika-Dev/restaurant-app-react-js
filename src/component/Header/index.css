@@ -1,0 +1,39 @@
+.header-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.order-icon-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.uni-heading {
+  font-size: 20px;
+}
+
+.order-heading {
+  font-size: 20px;
+}
+
+.cart-icon {
+  height: 50px;
+  margin-left: 10px;
+  width: 30px;
+}
+
+.line {
+  color: #d3d3d3;
+}
+
+.cart-count {
+  margin-top: 5px;
+  background-color: red;
+  height: 15px;
+  width: 15px;
+  border-radius: 15px;
+  color: white;
+}
